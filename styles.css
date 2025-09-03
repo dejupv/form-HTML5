@@ -1,0 +1,39 @@
+
+body {
+  background-color: #f8f9fa;
+}
+
+textarea {
+  resize: none;
+}
+
+/* Card principal */
+.card {
+  border-radius: 6px;
+}
+
+.card-header,
+.card-footer {
+  border-color: #dee2e6;
+}
+
+/*  Contenedor de logos de tarjetas */
+.card-logos-container {
+  background-color: #e9ecef; 
+  border-radius: 12px;       
+  padding: 8px 12px;         
+  display: inline-block;     
+}
+
+/* Logos individuales */
+.card-logos img {
+  filter: grayscale(100%);   
+  opacity: 0.8;
+  transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+/* Logo activo (cuando se selecciona) */
+.form-check-input:checked + .form-check-label img {
+  filter: grayscale(0%);
+  opacity: 1;
+}
